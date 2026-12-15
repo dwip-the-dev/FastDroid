@@ -1,0 +1,22 @@
+{
+  "id": "yoio",
+  "name": "yoio",
+  "category": "Communication",
+  "icon": "https://raw.githubusercontent.com/bitchballout/yoio-bot/main/icon.png",
+  "description": "Brazilian rule-based Android chatbot that converses, remembers context and researches public sources without AI or an LLM.",
+  "source": "https://github.com/bitchballout/yoio-bot",
+  "downloadUrl": "https://github.com/bitchballout/yoio-bot/releases/download/v11.5/yoio.apk",
+  "releaseTag": "v11.5",
+  "sha256": "5943be70b43f38c415ff0a90dc7358984e6d66b540679c7d28e25318a243cd75",
+  "lastUpdated": "2026-12-14",
+  "featured": false,
+  "tags": [
+    "chatbot",
+    "rule-based",
+    "no-ai",
+    "portuguese",
+    "dictionary",
+    "open-source",
+    "Communication"
+  ]
+}
